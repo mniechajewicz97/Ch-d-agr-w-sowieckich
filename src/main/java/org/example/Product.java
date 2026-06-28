@@ -13,14 +13,15 @@ public class Product {
 
     }
     public Double totalPrice() {
-       return productPrice * productQuantity;
+
+        return productPrice * productQuantity;
     }
 
-    public String  minimumPrice(Double minimumPrice) {
+    public boolean  minimumPrice(Double minimumPrice) {
         if (totalPrice() < minimumPrice) {
-            return "Minimum order amount is not met";
+            return false;
         }
-        return "Your Order is processing";
+        return true;
 
     }
 }

@@ -1,5 +1,6 @@
 package org.example;
 //1. W serwisie użytkownika napisz metodę, która sprawdza, czy podany login nie jest pusty i ma co najmniej 3 znaki.
+//2. W serwisie użytkownika napisz metodę, która sprawdza, czy wiek użytkownika pozwala na założenie konta.
 
 public class User {
     private String login;
