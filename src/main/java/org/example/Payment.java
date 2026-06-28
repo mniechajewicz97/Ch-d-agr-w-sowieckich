@@ -19,6 +19,9 @@ public class Payment {
     }
 
     public Boolean checkPayment(Double price) {
+        if (price < 0) {
+            return false;
+        }
         if (saldo >= price && isAccountActive()) {
             return true;
         }
