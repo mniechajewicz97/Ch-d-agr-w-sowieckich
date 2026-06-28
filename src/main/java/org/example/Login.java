@@ -16,19 +16,19 @@ public class Login {
     public boolean isNotBlocked() {
         return !isBlocked;
     }
+
     public boolean isAccountActive() {
         return isAccountActive;
     }
+
     public boolean isPasswordValid() {
         if (password == null) {
-            return false;
-        }
-        if (password.length() < 6) {
             return false;
         }
         return password.matches("^(?=.*[A-Za-z])(?=.*\\d).{6,}$");
 
     }
+
     public boolean canUserLogin() {
         if (isNotBlocked() && isAccountActive() && isPasswordValid()) {
             return true;
